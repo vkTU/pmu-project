@@ -1,0 +1,61 @@
+import { City } from '../types/city';
+
+export const BULGARIAN_CITIES: City[] = [
+  {
+    id: 'bg-sofia',
+    name: 'София',
+    country: 'България',
+    region: 'София-град',
+    municipality: 'Столична',
+    latitude: 42.6977,
+    longitude: 23.3219,
+    source: 'local',
+    type: 'city',
+  },
+  {
+    id: 'bg-plovdiv',
+    name: 'Пловдив',
+    country: 'България',
+    region: 'Пловдив',
+    municipality: 'Пловдив',
+    latitude: 42.1354,
+    longitude: 24.7453,
+    source: 'local',
+    type: 'city',
+  },
+  {
+    id: 'bg-varna',
+    name: 'Варна',
+    country: 'България',
+    region: 'Варна',
+    municipality: 'Варна',
+    latitude: 43.2141,
+    longitude: 27.9147,
+    source: 'local',
+    type: 'city',
+  },
+  {
+    id: 'bg-burgas',
+    name: 'Бургас',
+    country: 'България',
+    region: 'Бургас',
+    municipality: 'Бургас',
+    latitude: 42.5048,
+    longitude: 27.4626,
+    source: 'local',
+    type: 'city',
+  },
+  {
+    id: 'bg-ruse',
+    name: 'Русе',
+    country: 'България',
+    region: 'Русе',
+    municipality: 'Русе',
+    latitude: 43.8356,
+    longitude: 25.9657,
+    source: 'local',
+    type: 'city',
+  },
+];
+
+export const SOFIA_CITY = BULGARIAN_CITIES[0];
